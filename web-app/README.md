@@ -1,0 +1,3 @@
+# Web application
+
+Webアプリケーション機能はこのディレクトリに追加します。Cloudflare WorkersやPagesなどの構成は、アプリケーション要件が決まってから選択します。
