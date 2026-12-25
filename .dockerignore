@@ -1,0 +1,17 @@
+.git
+**/.venv
+**/__pycache__
+**/node_modules
+**/.pytest_cache
+**/.ruff_cache
+**/.mypy_cache
+**/.next
+**/dist
+**/build
+**/.env
+**/.env.*
+!**/.env.example
+**/*.log
+**/*.log.[0-9]*
+.devcontainer/squid/.local
+**/.DS_Store
