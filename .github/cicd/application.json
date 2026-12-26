@@ -5,24 +5,5 @@
   },
   "ci": {
     "enabled": true
-  },
-  "cloudflare": {
-    "enabled": false,
-    "projectPath": "",
-    "deployCommand": "",
-    "hosting": {
-      "provider": "workers",
-      "projectName": "",
-      "outputDirectory": ""
-    },
-    "previewEnvironmentEnabled": false,
-    "previewOrphanAuditEnabled": false,
-    "previewWorkerName": "",
-    "analysisArchiveEnabled": false
-  },
-  "deployments": {
-    "development": false,
-    "staging": false,
-    "production": false
   }
 }

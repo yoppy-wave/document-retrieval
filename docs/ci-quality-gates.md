@@ -10,7 +10,7 @@ Pull Request
   └─ Security check / security-check
 ```
 
-`stg`と`prod`のRulesetは4件すべてを必須チェックにします。どれかがfailure、cancelled、または未実行ならPRをマージできません。Cloudflare Previewはこれらの完了を待たず、同じPRイベントで独立して作成・更新します。Stg/Prodデプロイは、必須チェックを通過したPRのマージ後に、それぞれの対象ブランチへのpushで実行します。
+`stg`と`prod`のRulesetは4件すべてを必須チェックにします。どれかがfailure、cancelled、または未実行ならPRをマージできません。
 
 ## Test
 
@@ -67,5 +67,3 @@ python .github/scripts/check_security.py
 ```
 
 アプリにNodeプロジェクトを追加した後は、同じnode_modulesを共有するインストールコマンドを同時実行しません。CIでは各ジョブが独立したrunnerで動きます。意図的なpytest失敗、Ruff/ESLint違反、機密ログ、猶予境界値、固定版不一致、skipped/cancelledゲートをテストで確認します。
-
-Cloudflare・Preview Environment・各環境デプロイは引き続き初期無効です。品質チェックはCloudflare認証やデプロイコマンドを実行しません。アプリ追加後に`.github/cicd/application.json`を明示的に有効化し、必要なGitHub Environment Secretを設定します。
